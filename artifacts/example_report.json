@@ -1,0 +1,13 @@
+{
+  "configuration": {
+    "dataset": "iris",
+    "model": "logreg",
+    "metric": "accuracy",
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "model": "LogisticRegression",
+  "metric": "accuracy",
+  "metric_value": 0.9667,
+  "status": "ok"
+}
